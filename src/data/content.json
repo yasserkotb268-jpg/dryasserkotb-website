@@ -846,6 +846,14 @@
   ],
   "articles": [
     {
+      "title": "الاقتصاد بوصفه أداة قوة: متى تتحول المصالح إلى نفوذ استراتيجي؟",
+      "field": "صحيفة قضايا — سلسلة تأملات استراتيجية في أوضاع الشرق الأوسط، الجزء الثالث، المقال الثامن | النص الكامل منشور على موقع المؤلف ومُعدّ للعدد 109",
+      "file": "economy-as-strategic-power/article-08-economy-amiri.pdf",
+      "url": "/articles/economy-as-strategic-power/",
+      "image": "/posters/q109-economy-article08-map.webp",
+      "publicationStatus": "published"
+    },
+    {
       "title": "الجغرافيا التي تصنع القرار: كيف تتحول المواقع والممرات إلى نفوذ استراتيجي؟",
       "field": "صحيفة قضايا — تأملات استراتيجية في أوضاع الشرق الأوسط، الجزء الثالث، المقال السابع | النص منشور على موقع المؤلف ومعد للعدد 108",
       "file": "geography-that-shapes-decision/article-07-updated.pdf",
@@ -1309,6 +1317,12 @@
       }
     ],
     "posters": [
+      {
+        "title": "خريطة المقال الثامن — الاقتصاد بوصفه أداة قوة | العدد 109",
+        "file": "q109-economy-article08-map.webp",
+        "desc": "خريطة محاور المقال الثامن من الجزء الثالث: النفوذ الاقتصادي والأسواق والاستثمار والتمويل والعقوبات والأثر المرتد.",
+        "url": "/articles/economy-as-strategic-power/"
+      },
       {
         "title": "النفوذ والمسؤولية",
         "file": "q108-article07-quote3.webp",
