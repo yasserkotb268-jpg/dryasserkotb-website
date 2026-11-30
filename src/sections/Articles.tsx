@@ -19,6 +19,7 @@ export default function Articles() {
 
         <div className="grid gap-5 md:grid-cols-2">
           {articles.map((a, i) => {
+            const isEnglish = a.language === 'en';
             const isPublished = a.publicationStatus === 'published';
             const pdfUrl = isPublished && a.file ? assetPath('articles', a.file) : undefined;
             const readingUrl = isPublished ? (a.url || pdfUrl) : undefined;
@@ -26,7 +27,8 @@ export default function Articles() {
             return (
               <article
                 key={a.title}
-                dir="rtl"
+                lang={a.language || 'ar'}
+                dir={isEnglish ? 'ltr' : 'rtl'}
                 className="card-glow reveal flex min-w-0 flex-col gap-4 rounded-xl border border-border bg-card p-5 sm:p-6"
                 style={{ transitionDelay: `${(i % 2) * 60}ms` }}
               >
@@ -42,7 +44,7 @@ export default function Articles() {
                     />
                   </a>
                 )}
-                <div className="w-full min-w-0 text-right">
+                <div className={`w-full min-w-0 ${isEnglish ? 'text-left' : 'text-right'}`}>
                   <h3 className="mb-2 break-words font-display text-xl font-bold leading-relaxed text-foreground">
                     {a.title}
                   </h3>
@@ -59,20 +61,20 @@ export default function Articles() {
                       href={readingUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label={`قراءة مقال ${a.title}`}
+                      aria-label={isEnglish ? `Read article: ${a.title}` : `قراءة مقال ${a.title}`}
                       className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-primary/40 bg-primary/10 px-3.5 py-2.5 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:flex-none"
                     >
-                      قراءة المقال
+                      {isEnglish ? 'Read article' : 'قراءة المقال'}
                       <Newspaper className="h-4 w-4" aria-hidden="true" />
                     </a>
                     {pdfUrl && (
                       <a
                         href={pdfUrl}
                         download
-                        aria-label={`تحميل نسخة PDF من مقال ${a.title}`}
+                        aria-label={isEnglish ? `Download article PDF: ${a.title}` : `تحميل نسخة PDF من مقال ${a.title}`}
                         className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-primary/40 px-3.5 py-2.5 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-primary-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary sm:flex-none"
                       >
-                        تحميل PDF
+                        {isEnglish ? 'Download PDF' : 'تحميل PDF'}
                         <Download className="h-4 w-4" aria-hidden="true" />
                       </a>
                     )}
