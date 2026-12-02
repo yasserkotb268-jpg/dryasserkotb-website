@@ -50,6 +50,14 @@ export default function YK7() {
           </div>
         </article>
 
+        <article id="yk7-business-case-studies" className="reveal mb-10 scroll-mt-24 rounded-2xl border border-primary/40 bg-card p-6 md:p-8" dir="rtl" aria-labelledby="yk7-business-case-studies-title">
+          <p className="mb-2 text-sm font-bold text-primary">وحدة استشارات الأعمال | ديسمبر 2026</p>
+          <h3 id="yk7-business-case-studies-title" className="font-display text-2xl font-bold leading-relaxed text-foreground">دراسات حالة في تطوير الأعمال والاستشارات المؤسسية</h3>
+          <p className="mt-3 leading-[1.9] text-muted-foreground">سلسلة تطبيقية من واقع المؤسسات المحلية والعربية والعالمية، بالتوازي مع إعداد كتاب «تطوير الأعمال في ميزان الواقع».</p>
+          <p className="mt-3 text-sm font-semibold">إعداد وتأليف: د. ياسر سيد عبد السلام قطب</p>
+          <a href="/yk7-units/business-case-studies/" className="mt-5 inline-flex min-h-11 items-center gap-2 rounded-lg border border-primary/45 bg-primary/10 px-5 py-3 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"><BookOpen className="h-5 w-5" aria-hidden="true" /> قراءة السلسلة والدراسة الأولى</a>
+        </article>
+
         {yk7.facebook && (
           <div className="reveal mb-8 flex justify-center">
             <a
