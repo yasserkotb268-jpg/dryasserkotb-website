@@ -1071,21 +1071,24 @@
     },
     {
       "title": "وأجسام البغال وأحلام العصافير: قراءة فلسفية بين المظهر والجوهر",
-      "field": "قراءة فلسفية.",
+      "field": "قراءة فلسفية ونفسية في العلاقة بين الجسد والعقل والوعي",
       "file": "article-mules-bodies-sparrows-dreams.pdf",
-      "publicationStatus": "title_only"
+      "publicationStatus": "published",
+      "url": "/articles/mules-bodies-sparrows-dreams/"
     },
     {
-      "title": "خدعوك فقالوا... الفلسفة طريق الضلال!",
-      "field": "تأصيل فلسفي.",
+      "title": "الفلسفة بين النقد وسوء الفهم",
+      "field": "قراءة في العلاقة بين العقل والدين",
       "file": "article-philosophy-not-misguidance.pdf",
-      "publicationStatus": "title_only"
+      "publicationStatus": "published",
+      "url": "/articles/philosophy-not-misguidance/"
     },
     {
-      "title": "الزود عن الثوابت",
-      "field": "الثوابت مرتكزات كل نهضة حقيقية.",
+      "title": "الذود عن الثوابت في زمن التمييع",
+      "field": "وعي لا تعصب، وثبات لا جمود",
       "file": "article-defending-constants.pdf",
-      "publicationStatus": "title_only"
+      "publicationStatus": "published",
+      "url": "/articles/defending-constants/"
     },
     {
       "title": "استعادة الكلمة واستعادة الكفاءة: من التمكين الإنساني إلى التميّز المؤسسي",
