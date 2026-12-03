@@ -1050,21 +1050,24 @@
     },
     {
       "title": "الوعي يصنع القيادة: لماذا يبدأ الإصلاح من المجتمع قبل القائد؟",
-      "field": "القيادة والوعي المجتمعي.",
+      "field": "القيادة والوعي المجتمعي ونموذج YK-IRM",
       "file": "article-awareness-makes-leadership.pdf",
-      "publicationStatus": "title_only"
+      "publicationStatus": "published",
+      "url": "/articles/awareness-makes-leadership/"
     },
     {
       "title": "القيادة تتجاوز الألقاب",
-      "field": "القيادة من منظور إنساني — المعهد العربي للاعتماد.",
+      "field": "نحو فهم إنساني واستراتيجي لمفهوم القيادة في المناصب العليا",
       "file": "article-leadership-beyond-titles.pdf",
-      "publicationStatus": "title_only"
+      "publicationStatus": "published",
+      "url": "/articles/leadership-beyond-titles/"
     },
     {
       "title": "حين يقودك العلم لا اللقب: عن جوهر الباحث وتكامل الهوية",
-      "field": "تنويه تحليلي فلسفي–نفسي — المعهد العربي للاعتماد.",
+      "field": "قراءة فلسفية ونفسية في هوية الباحث",
       "file": "article-when-science-leads-not-title.pdf",
-      "publicationStatus": "title_only"
+      "publicationStatus": "published",
+      "url": "/articles/when-science-leads-not-title/"
     },
     {
       "title": "وأجسام البغال وأحلام العصافير: قراءة فلسفية بين المظهر والجوهر",
