@@ -17,6 +17,7 @@ export default function QadayaArticles() {
           icon={Newspaper}
           description="أرشيف العناوين والمقالات، وتُتاح القراءة فقط للنسخ التي اكتملت مراجعتها وتنسيقها."
         />
+        <a href="/qadaya/archive/" className="mb-7 inline-flex rounded-xl border border-primary/40 bg-primary/10 px-5 py-3 font-bold text-primary hover:bg-primary hover:text-primary-foreground">تصفح أرشيف أعداد صحيفة قضايا</a>
         <div className="grid gap-5 md:grid-cols-2">
           {items.map((a) => {
             const isPublished = a.publicationStatus === 'published';
