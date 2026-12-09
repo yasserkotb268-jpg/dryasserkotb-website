@@ -100,6 +100,15 @@ export default function Contact() {
           </div>
 
           <div className="mt-8 border-t border-border/60 pt-8">
+            <p className="font-bold leading-relaxed text-foreground">مراسلات قراء مقالاتي في صحيفة «قضايا»</p>
+            <p className="mt-1 text-sm text-muted-foreground">للاستفسارات والملاحظات والمقترحات بشأن المقالات المنشورة وكلمة مستشار التحرير.</p>
+            <a href="mailto:qadaya.newspaper@gmail.com?subject=%D9%85%D8%B1%D8%A7%D8%B3%D9%84%D8%A9%20%D9%82%D8%A7%D8%B1%D8%A6%20%E2%80%94%20%D8%B5%D8%AD%D9%8A%D9%81%D8%A9%20%D9%82%D8%B6%D8%A7%D9%8A%D8%A7%20%E2%80%94%20%D8%AF.%20%D9%8A%D8%A7%D8%B3%D8%B1%20%D9%82%D8%B7%D8%A8" className="mt-3 inline-flex min-h-11 max-w-full items-center gap-2 text-sm font-semibold text-primary hover:underline sm:text-base">
+              <Mail className="h-5 w-5 shrink-0" aria-hidden="true"/>
+              <span className="break-all" dir="ltr">qadaya.newspaper@gmail.com</span>
+            </a>
+          </div>
+
+          <div className="mt-8 border-t border-border/60 pt-8">
             <p className="font-bold leading-relaxed text-foreground">الدعم المهني وتطوير المسار الوظيفي</p>
             <p className="mt-1 text-sm text-muted-foreground">وحدة استشارات الأعمال | YK7 — للتنسيق والمتابعة</p>
             <a href="mailto:career.support@dryasserkotb.com" className="mt-3 inline-flex min-h-11 max-w-full items-center gap-2 text-sm font-semibold text-primary hover:underline sm:text-base">
