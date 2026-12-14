@@ -10,6 +10,7 @@ import Works from '@/sections/Works';
 import Research from '@/sections/Research';
 import YK7 from '@/sections/YK7';
 import Lectures from '@/sections/Lectures';
+import MediaAppearances from '@/sections/MediaAppearances';
 import Seminars from '@/sections/Seminars';
 import Programs from '@/sections/Programs';
 import Publications from '@/sections/Publications';
@@ -36,6 +37,7 @@ export default function Home() {
         <Research />
         <YK7 />
         <Lectures />
+        <MediaAppearances />
         <Seminars />
         <Programs />
         <Articles />
