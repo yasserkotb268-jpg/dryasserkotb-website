@@ -45,6 +45,34 @@ export default function MediaAppearances() {
             </div>
           </article>
         </div>
+        <div className="mt-12">
+          <h3 className="mb-3 font-display text-2xl font-bold text-foreground">مقتطفات من اللقاء الإعلامي</h3>
+          <p className="mb-6 text-sm leading-relaxed text-muted-foreground">مختارات من التسجيل الأصلي بصوت المتحدثين، مع التصميم المعتمد بخط Amiri. العبارات التحريرية المضافة إلى المقاطع مستمدة من كتابات المؤلف اللاحقة، وليست تفريغًا حرفيًا للحوار.</p>
+          <div className="grid items-start gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {[
+              { id: 'HaqwitujVPw', duration: '59 ثانية', title: 'الذكاء الاصطناعي ومستقبل الإنسان — مقتطف من اللقاء' },
+              { id: 'mWLAhfY9Lek', duration: 'دقيقة و8 ثوانٍ', title: 'الذكاء الاصطناعي — مقتطف من الأرشيف الإعلامي' },
+            ].map((clip) => (
+              <article key={clip.id} className="card-glow rounded-2xl border border-border bg-card p-5">
+                <h4 className="mb-2 font-display text-lg font-bold leading-relaxed text-foreground">{clip.title}</h4>
+                <p className="mb-4 text-sm text-muted-foreground">{clip.duration}</p>
+                <iframe
+                  src={`https://www.youtube-nocookie.com/embed/${clip.id}`}
+                  title={clip.title}
+                  className="mx-auto aspect-[9/16] w-full max-w-[340px] rounded-xl border border-border bg-black"
+                  loading="lazy"
+                  allow="fullscreen; encrypted-media; picture-in-picture"
+                  allowFullScreen
+                />
+                <a href={`https://www.youtube.com/watch?v=${clip.id}`} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex rounded-lg border border-primary/40 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/10">مشاهدة المقطع</a>
+              </article>
+            ))}
+          </div>
+          <blockquote className="mt-8 rounded-xl border-r-4 border-primary bg-card p-5">
+            <p className="font-display text-xl font-bold leading-relaxed text-foreground">الوعي المتزن + التقنية المنضبطة = تقدم إنساني مستدام.</p>
+            <p className="mt-2 text-sm text-muted-foreground">د. ياسر قطب — من مقال «من حوكمة الخوارزميات إلى حوكمة الوعي» (2026)، قراءة مكمّلة للقاء.</p>
+          </blockquote>
+        </div>
       </div>
     </section>
   );
