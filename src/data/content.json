@@ -851,6 +851,15 @@
   ],
   "articles": [
     {
+      "title": "السيادة التكنولوجية وحدود الاستقلال: من امتلاك التقنية إلى امتلاك القرار",
+      "field": "صحيفة قضايا — سلسلة تأملات استراتيجية في أوضاع الشرق الأوسط | الجزء الثالث: القرار الاستراتيجي وموازين القوة | المقال العاشر — العدد 111",
+      "file": "technological-sovereignty/article-10-technological-sovereignty-expanded.pdf",
+      "url": "/articles/technological-sovereignty/",
+      "image": "/posters/q111-yk7-seven-dimensions.png",
+      "language": "ar",
+      "publicationStatus": "published"
+    },
+    {
       "title": "من سيناء المصرية، عبر بلاد الشام، إلى بلاد الرافدين",
       "field": "منصة الرصد الاستراتيجي YK7 | مقومات القوة الاستراتيجية وشروط تحويلها إلى نفوذ مستدام | 9 ديسمبر 2026",
       "file": "sinai-levant-mesopotamia-strategic-power-2026/sinai-levant-mesopotamia-strategic-power-2026.pdf",
@@ -1374,6 +1383,18 @@
     ],
     "posters": [
       {
+        "title": "الميزان السباعي للسيادة التكنولوجية | العدد 111",
+        "file": "q111-yk7-seven-dimensions.png",
+        "desc": "إطار إجرائي مقترح ضمن منظومة YK7 لفحص سبعة أبعاد للسيادة التكنولوجية.",
+        "url": "/articles/technological-sovereignty/"
+      },
+      {
+        "title": "من السيادة التكنولوجية إلى القدرة التنفيذية | العدد 111",
+        "file": "q111-yk7-execution-roadmap.png",
+        "desc": "خارطة تنفيذية من التشخيص والتقييم إلى القياس والمراجعة والتطوير.",
+        "url": "/articles/technological-sovereignty/"
+      },
+      {
         "title": "خريطة المقال الثامن — الاقتصاد بوصفه أداة قوة | العدد 109",
         "file": "q109-economy-article08-map.webp",
         "desc": "خريطة محاور المقال الثامن من الجزء الثالث: النفوذ الاقتصادي والأسواق والاستثمار والتمويل والعقوبات والأثر المرتد.",
@@ -1720,4 +1741,3 @@
     }
   ]
 }
-
