@@ -67,6 +67,19 @@ export default function MediaAppearances() {
                 <a href={`https://www.youtube.com/watch?v=${clip.id}`} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex rounded-lg border border-primary/40 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/10">مشاهدة المقطع</a>
               </article>
             ))}
+            <article className="card-glow rounded-2xl border border-border bg-card p-5">
+              <h4 className="mb-2 font-display text-lg font-bold leading-relaxed text-foreground">الذكاء الاصطناعي ومستقبل الإنسان — المقتطف الرابع</h4>
+              <p className="mb-4 text-sm text-muted-foreground">دقيقة و2 ثانية</p>
+              <iframe
+                src="https://www.tiktok.com/player/v1/7719934650965101831"
+                title="الذكاء الاصطناعي ومستقبل الإنسان — المقتطف الرابع"
+                className="mx-auto aspect-[9/16] w-full max-w-[340px] rounded-xl border border-border bg-black"
+                loading="lazy"
+                allow="fullscreen"
+                allowFullScreen
+              />
+              <a href="https://www.tiktok.com/@dryasserkotb/video/7719934650965101831" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex rounded-lg border border-primary/40 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/10">مشاهدة المقطع</a>
+            </article>
           </div>
           <blockquote className="mt-8 rounded-xl border-r-4 border-primary bg-card p-5">
             <p className="font-display text-xl font-bold leading-relaxed text-foreground">الوعي المتزن + التقنية المنضبطة = تقدم إنساني مستدام.</p>
