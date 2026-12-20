@@ -9,7 +9,7 @@ export default function YK7() {
   const ref = useReveal<HTMLElement>();
   useEffect(() => {
     const targetId = window.location.hash.slice(1);
-    if (targetId === 'art-monitoring' || targetId === 'yk7-publications' || yk7.publications?.some((publication) => publication.slug === targetId)) {
+    if (targetId === 'yk7-podcast' || targetId === 'art-monitoring' || targetId === 'yk7-publications' || yk7.publications?.some((publication) => publication.slug === targetId)) {
       document.getElementById(targetId)?.scrollIntoView({ behavior: 'instant', block: 'start' });
     }
   }, []);
@@ -48,6 +48,17 @@ export default function YK7() {
               قراءة وتحميل PDF
             </a>
           </div>
+        </article>
+
+        <article id="yk7-podcast" className="mb-10 scroll-mt-24 rounded-2xl border border-primary/40 bg-card p-5 md:p-7" dir="rtl">
+          <a href="/yk7/podcast/01/" className="group flex flex-col items-center gap-6 sm:flex-row">
+            <img src="/yk7/podcast/01/cover.webp" width="1280" height="720" loading="lazy" alt="غلاف الحلقة الأولى من حوارات معرفية" className="w-full rounded-xl sm:w-2/5" />
+            <div style={{ fontFamily: 'Amiri, serif' }}>
+              <p className="text-lg text-primary">حوارات معرفية · الحلقة الأولى</p>
+              <h3 className="my-3 text-2xl font-bold leading-relaxed">صناعة القرارات الإدارية بميزان المقاصد الشرعية</h3>
+              <span className="text-lg font-bold text-primary group-hover:underline">مشاهدة الحلقة · <bdi>15:59</bdi></span>
+            </div>
+          </a>
         </article>
 
         <article id="yk7-business-case-studies" className="reveal mb-10 scroll-mt-24 rounded-2xl border border-primary/40 bg-card p-6 md:p-8" dir="rtl" aria-labelledby="yk7-business-case-studies-title">
