@@ -63,7 +63,7 @@ export default function Works() {
               </div>
             </article>
             <article className="flex flex-col items-center gap-4 rounded-xl border border-border bg-background/40 p-4 text-center sm:flex-row sm:text-right">
-              <img src="/books/yk7-contract-2026/cover-maqasid-decision-2026.svg" width="840" height="1188" loading="lazy" alt="الغلاف التعريفي لكتاب ميزان المقاصد وجودة القرار" className="h-48 w-auto shrink-0 rounded-md object-contain shadow-lg" />
+              <img src="/books/maqasid-decision-quality-2026/front.webp" width="1024" height="1536" loading="lazy" alt="الغلاف الأمامي لكتاب ميزان المقاصد وجودة القرار" className="h-48 w-auto shrink-0 rounded-md object-contain shadow-lg" />
               <div className="flex-1">
                 <h4 className="font-display text-lg font-bold leading-relaxed">ميزان المقاصد وجودة القرار</h4>
                 <p className="my-2 text-sm leading-[1.9] text-muted-foreground">من البناء الأصولي للمصلحة والمآلات إلى إطار إجرائي معاصر لتقويم القرار.</p>
