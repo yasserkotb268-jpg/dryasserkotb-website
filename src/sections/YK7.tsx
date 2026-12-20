@@ -9,7 +9,7 @@ export default function YK7() {
   const ref = useReveal<HTMLElement>();
   useEffect(() => {
     const targetId = window.location.hash.slice(1);
-    if (targetId === 'yk7-publications' || yk7.publications?.some((publication) => publication.slug === targetId)) {
+    if (targetId === 'art-monitoring' || targetId === 'yk7-publications' || yk7.publications?.some((publication) => publication.slug === targetId)) {
       document.getElementById(targetId)?.scrollIntoView({ behavior: 'instant', block: 'start' });
     }
   }, []);
@@ -89,6 +89,20 @@ export default function YK7() {
             الكلمات والبوسترات
           </a>
         </nav>
+
+        <article id="art-monitoring" className="mb-10 scroll-mt-24 rounded-2xl border border-primary/40 bg-card p-6 md:p-8" dir="rtl">
+          <div className="flex flex-col gap-6 sm:flex-row sm:items-center">
+            <img loading="lazy" width={160} height={200} className="w-40 rounded-lg" src="/yk7/art-monitoring/anbar-almawt/poster.jpg" alt="ملصق قراءة مسلسل عنبر الموت" />
+            <div>
+              <h3 className="font-display text-2xl font-bold text-foreground">وحدة رصد الأعمال الفنية</h3>
+              <p className="my-3 leading-loose">عنبر الموت… انتصر المحامي، فهل انتصرت العدالة؟</p>
+              <div className="flex flex-wrap gap-5 text-primary">
+                <a className="font-bold underline" href="/yk7/art-monitoring/anbar-almawt/">قراءة المقال</a>
+                <a className="underline" href="/yk7/art-monitoring/">القراءات والتحليلات الفنية</a>
+              </div>
+            </div>
+          </div>
+        </article>
 
         <article id="career-support-summary" className="mb-10 scroll-mt-24 rounded-2xl border border-primary/40 bg-card p-6 md:p-8" aria-labelledby="career-support-summary-title">
           <div className="mb-4 flex items-center gap-3 text-primary">
