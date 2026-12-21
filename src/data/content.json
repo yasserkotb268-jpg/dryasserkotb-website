@@ -855,6 +855,15 @@
   ],
   "articles": [
     {
+      "title": "القوى الكبرى والشرق الأوسط.. تنافس أم توزيع أدوار؟",
+      "field": "صحيفة قضايا — سلسلة تأملات استراتيجية في أوضاع الشرق الأوسط | الجزء الثالث: القرار الاستراتيجي وموازين القوة | المقال الحادي عشر — العدد 112",
+      "file": "great-powers-middle-east/q112.pdf",
+      "url": "/articles/great-powers-middle-east/",
+      "image": "/posters/q112-0.webp",
+      "language": "ar",
+      "publicationStatus": "published"
+    },
+    {
       "title": "إفادة علمية حول تسميات الطب التكاملي — نقد الطب البديل والطب التكميلي والطب الشمولي",
       "field": "طلب المراجعة الفنية المرسل إلى منظمة الصحة العالمية | المذكرة الأصلية بالعربية والإنجليزية | ٣٠ سبتمبر ٢٠٢٦",
       "url": "/articles/integrative-medicine-terminology-who-2026.html",
@@ -1416,6 +1425,30 @@
       }
     ],
     "posters": [
+      {
+        "title": "كلمة تحليلية وتوصية مستشار التحرير | العدد 112",
+        "file": "q112-0.webp",
+        "desc": "القوى الكبرى والشرق الأوسط.. تنافس أم توزيع أدوار؟",
+        "url": "/articles/great-powers-middle-east/#poster-0"
+      },
+      {
+        "title": "قراءة الشروط وفهم المصالح | العدد 112",
+        "file": "q112-1.webp",
+        "desc": "القوى الكبرى والشرق الأوسط.. تنافس أم توزيع أدوار؟",
+        "url": "/articles/great-powers-middle-east/#poster-1"
+      },
+      {
+        "title": "اختيار نقطة البداية في التحليل | العدد 112",
+        "file": "q112-2.webp",
+        "desc": "القوى الكبرى والشرق الأوسط.. تنافس أم توزيع أدوار؟",
+        "url": "/articles/great-powers-middle-east/#poster-2"
+      },
+      {
+        "title": "المبادرة وصناعة القرار | العدد 112",
+        "file": "q112-3.webp",
+        "desc": "القوى الكبرى والشرق الأوسط.. تنافس أم توزيع أدوار؟",
+        "url": "/articles/great-powers-middle-east/#poster-3"
+      },
       {
         "title": "الميزان السباعي للسيادة التكنولوجية | العدد 111",
         "file": "q111-yk7-seven-dimensions.png",
