@@ -50,6 +50,17 @@ export default function YK7() {
           </div>
         </article>
 
+        <article id="egypt-economic-development" className="reveal mb-10 scroll-mt-24 rounded-2xl border border-primary/40 bg-card p-6 md:p-8" dir="rtl" aria-labelledby="egypt-economic-development-title">
+          <p className="mb-2 text-sm font-bold text-primary">مبادرة معرفية وتنموية مستقلة | ديسمبر 2026</p>
+          <h3 id="egypt-economic-development-title" className="font-display text-2xl font-bold leading-relaxed text-foreground md:text-3xl">مبادرة YK7 لدعم التنافسية الاقتصادية والتنمية المصرية</h3>
+          <p className="mt-3 font-bold text-foreground">المعرفة في خدمة الوطن</p>
+          <p className="mt-3 max-w-3xl leading-[1.9] text-muted-foreground">مبادرة توظف الرصد الاستراتيجي والمعرفة لتحديد الفرص الاقتصادية والتصديرية الدولية ودعم الجاهزية المؤسسية والتنافسية المصرية.</p>
+          <div className="mt-5 flex flex-wrap gap-3">
+            <a href="/egypt-economic-development/" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-primary/45 bg-primary/10 px-5 py-3 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-primary-foreground"><BookOpen className="h-5 w-5" aria-hidden="true" /> التعريف بالمبادرة</a>
+            <a href="/egypt-economic-development/YK7-EGY-001-AR.pdf" target="_blank" rel="noopener noreferrer" type="application/pdf" className="inline-flex min-h-11 items-center gap-2 rounded-lg border border-border px-5 py-3 text-sm font-bold text-foreground transition-colors hover:border-primary hover:text-primary"><Download className="h-5 w-5" aria-hidden="true" /> وثيقة التأسيس PDF</a>
+          </div>
+        </article>
+
         <article id="yk7-podcast" className="mb-10 scroll-mt-24 rounded-2xl border border-primary/40 bg-card p-5 md:p-7" dir="rtl">
           <a href="/yk7/podcast/01/" className="group flex flex-col items-center gap-6 sm:flex-row">
             <img src="/yk7/podcast/01/cover.webp" width="1280" height="720" loading="lazy" alt="غلاف الحلقة الأولى من حوارات معرفية" className="w-full rounded-xl sm:w-2/5" />
