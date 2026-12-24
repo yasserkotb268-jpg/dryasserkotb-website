@@ -28,6 +28,20 @@ export default function Home() {
       <main>
         <Hero />
         <About />
+        <section id="diplomacy-international-relations" dir="rtl" className="mx-auto max-w-6xl px-4 py-12 md:px-8">
+          <div className="rounded-2xl border border-border bg-card p-6 md:p-10">
+            <p className="mb-3 text-sm font-semibold text-primary">مسارات الخبرة والاهتمام البحثي</p>
+            <h2 className="mb-4 text-2xl font-bold leading-relaxed md:text-3xl">الدبلوماسية والعلاقات الدولية</h2>
+            <p className="mb-5 text-lg font-semibold leading-relaxed">من تكامل المعرفة إلى بناء الشراكات واستشراف الأزمات</p>
+            <p className="mb-5 leading-loose text-muted-foreground">يمثل هذا المجال أحد امتدادات المسيرة الفكرية والمهنية للدكتور ياسر سيد عبد السلام قطب، التي تجمع بين الدراسات البينية والتحليل الاستراتيجي والقانون والإدارة والحوكمة والسلوك الإنساني. ويشمل اهتمامه البحثي فهم التحولات الدولية والإقليمية، وأدوار المنظمات الدولية، وآليات التعاون المؤسسي وبناء الشراكات وإدارة النزاعات.</p>
+            <ul className="list-disc space-y-3 pr-6 leading-loose text-muted-foreground">
+              <li>البحث والكتابة في العلاقات الدولية والدبلوماسية، وتحليل الأوضاع الإقليمية ضمن سلسلة «تأملات استراتيجية».</li>
+              <li>التحكيم الدولي وتسوية المنازعات، والاهتمام بالدبلوماسية الوقائية والحوار المؤسسي.</li>
+              <li>المشاركة في البرامج والفعاليات العلمية والدبلوماسية، والعمل التطوعي والاستشاري في المؤسسات والهيئات العلمية والمهنية.</li>
+              <li>توظيف خبرات الإدارة وتطوير الأعمال وبناء الشراكات في إطار التكامل المعرفي ضمن منصة الرصد الاستراتيجي YK7.</li>
+            </ul>
+          </div>
+        </section>
         <VisionMission />
         <Qualifications />
         <Positions />
