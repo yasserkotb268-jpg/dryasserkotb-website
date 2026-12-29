@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://dryasserkotb.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -536,7 +536,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://dryasserkotb.com/yk7-units/</loc><lastmod>2026-11-07</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://dryasserkotb.com/yk7-units/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url>
     <loc>https://dryasserkotb.com/articles/al-qaed-beyond-moment-yk7-2026.html</loc>
     <lastmod>2026-11-12</lastmod>
@@ -717,5 +717,6 @@
     <priority>0.8</priority>
   </url>
   <url><loc>https://dryasserkotb.com/articles/negotiation-agenda-order/</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://dryasserkotb.com/yk7-units/textual-scholarship/</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
 
