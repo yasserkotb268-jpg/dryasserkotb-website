@@ -119,6 +119,32 @@ export default function MediaAppearances() {
               />
               <a href="https://www.tiktok.com/@dryasserkotb/video/7721046588721810709" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex rounded-lg border border-primary/40 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/10">مشاهدة المقطع</a>
             </article>
+            <article className="card-glow rounded-2xl border border-border bg-card p-5">
+              <h4 className="mb-2 font-display text-lg font-bold leading-relaxed text-foreground">الذكاء الاصطناعي ومستقبل الإنسان — المقتطف الثامن</h4>
+              <p className="mb-4 text-sm text-muted-foreground">دقيقة وثانيتان</p>
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/25sr4qIvIzE"
+                title="الذكاء الاصطناعي ومستقبل الإنسان — المقتطف الثامن"
+                className="mx-auto aspect-[9/16] w-full max-w-[340px] rounded-xl border border-border bg-black"
+                loading="lazy"
+                allow="fullscreen; encrypted-media; picture-in-picture"
+                allowFullScreen
+              />
+              <a href="https://www.youtube.com/shorts/25sr4qIvIzE" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex rounded-lg border border-primary/40 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/10">مشاهدة المقطع</a>
+            </article>
+            <article className="card-glow rounded-2xl border border-border bg-card p-5">
+              <h4 className="mb-2 font-display text-lg font-bold leading-relaxed text-foreground">الذكاء الاصطناعي ومستقبل الإنسان — المقتطف العاشر</h4>
+              <p className="mb-4 text-sm text-muted-foreground">دقيقة و8 ثوانٍ</p>
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/J92UrdomhyA"
+                title="الذكاء الاصطناعي ومستقبل الإنسان — المقتطف العاشر"
+                className="mx-auto aspect-[9/16] w-full max-w-[340px] rounded-xl border border-border bg-black"
+                loading="lazy"
+                allow="fullscreen; encrypted-media; picture-in-picture"
+                allowFullScreen
+              />
+              <a href="https://www.youtube.com/shorts/J92UrdomhyA" target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex rounded-lg border border-primary/40 px-4 py-2 text-sm font-bold text-primary hover:bg-primary/10">مشاهدة المقطع</a>
+            </article>
           </div>
           <blockquote className="mt-8 rounded-xl border-r-4 border-primary bg-card p-5">
             <p className="font-display text-xl font-bold leading-relaxed text-foreground">الوعي المتزن + التقنية المنضبطة = تقدم إنساني مستدام.</p>
