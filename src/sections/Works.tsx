@@ -20,24 +20,23 @@ export default function Works() {
         />
 
         <section aria-labelledby="bau-library-catalog" className="reveal mb-10 rounded-2xl border border-primary/40 bg-card p-5 md:p-8" dir="rtl">
-          <p className="mb-2 text-sm font-semibold text-primary">الفهرسة المكتبية | تأكيد السجل في <time dateTime="2026-11-27">27 نوفمبر 2026</time></p>
-          <h3 id="bau-library-catalog" className="font-display text-2xl font-bold leading-relaxed text-foreground md:text-3xl">
-            كتاب القانون والتنمية الرشيدة والذكاء الاصطناعي في فهرس مكتبات جامعة بيروت العربية
-          </h3>
-          <p className="my-4 max-w-4xl text-base leading-[2] text-muted-foreground">
-            أُدرج كتاب «القانون والتنمية الرشيدة والذكاء الاصطناعي في عصر التحول الرقمي» للدكتور ياسر سيد عبد السلام قطب
-            في الفهرس الإلكتروني لمكتبات جامعة بيروت العربية، بمعرّف السجل <bdi>132252</bdi>.
-            وزوّدت إدارة المكتبات المؤلف بالرابط المباشر للسجل للاطلاع والتوثيق.
-          </p>
-          <div className="flex flex-wrap gap-3">
-            <a href="/news/beirut-arab-university-library-catalog-2026/" className="inline-flex min-h-11 items-center rounded-lg border border-primary/40 bg-primary/10 px-4 py-2 text-base font-bold text-primary transition-colors hover:bg-primary hover:text-primary-foreground">
-              قراءة خبر الفهرسة
-            </a>
-            <a href="/books/law-development-ai-digital-2026/#library-catalog" className="inline-flex min-h-11 items-center rounded-lg border border-border px-4 py-2 text-base font-bold text-foreground transition-colors hover:border-primary">
-              صفحة الكتاب والتوثيق المكتبي
-            </a>
-            <a href="https://librarycatalog.bau.edu.lb/cgi-bin/koha/opac-detail.pl?biblionumber=132252" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center px-2 py-2 text-base font-bold text-primary underline underline-offset-4">
-              عرض السجل في فهرس الجامعة
+          <div className="grid items-start gap-6 md:grid-cols-[minmax(0,1fr)_300px]">
+            <div>
+              <p className="mb-2 text-sm font-semibold text-primary">الحضور الأكاديمي الدولي | <time dateTime="2026-12-30">30 ديسمبر 2026</time></p>
+              <h3 id="bau-library-catalog" className="font-display text-2xl font-bold leading-relaxed text-foreground md:text-3xl">من بيروت إلى لندن | حضور أكاديمي دولي</h3>
+              <p className="my-3 text-base font-semibold leading-[2] text-foreground">كتاب «القانون والتنمية الرشيدة والذكاء الاصطناعي في عصر التحول الرقمي»</p>
+              <div className="my-4 grid gap-3">
+                <div className="rounded-xl border border-border p-4"><h4 className="font-display text-lg font-bold text-primary">جامعة بيروت العربية — الفهرسة مؤكدة</h4><p className="mt-1 text-sm leading-[2] text-muted-foreground">السجل الرسمي رقم <bdi>132252</bdi>، وأُكّد رابط الفهرسة في 27 نوفمبر 2026.</p></div>
+                <div className="rounded-xl border border-border p-4"><h4 className="font-display text-lg font-bold text-primary">جامعة لندن — قبول النسخة المطبوعة</h4><p className="mt-1 text-sm leading-[2] text-muted-foreground">رحّب معهد الدراسات القانونية المتقدمة (IALS) باقتناء نسخة مطبوعة في 7 أكتوبر 2026، تمهيدًا للفهرسة بعد الإرسال والاستلام.</p></div>
+              </div>
+              <div className="flex flex-wrap gap-3">
+                <a href="/news/beirut-to-london-academic-presence-2026/" className="inline-flex min-h-11 items-center rounded-lg border border-primary/40 bg-primary/10 px-4 py-2 text-base font-bold text-primary transition-colors hover:bg-primary hover:text-primary-foreground">قراءة التنويه والبوسترات</a>
+                <a href="/books/law-development-ai-digital-2026/" className="inline-flex min-h-11 items-center rounded-lg border border-border px-4 py-2 text-base font-bold text-foreground transition-colors hover:border-primary">صفحة الكتاب</a>
+                <a href="https://librarycatalog.bau.edu.lb/cgi-bin/koha/opac-detail.pl?biblionumber=132252" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center px-2 py-2 text-base font-bold text-primary underline underline-offset-4">عرض سجل بيروت الرسمي</a>
+              </div>
+            </div>
+            <a href="/news/beirut-to-london-academic-presence-2026/" className="mx-auto block w-full max-w-[300px]">
+              <img src="/news/beirut-to-london-academic-presence-2026/poster-ar.webp" width="1080" height="1350" loading="lazy" alt="من بيروت إلى لندن: فهرسة الكتاب وقبول النسخة المطبوعة" className="h-auto w-full rounded-xl border border-primary/30 shadow-lg" />
             </a>
           </div>
         </section>
