@@ -50,7 +50,7 @@ export default function Works() {
           <p className="my-3 max-w-4xl text-sm leading-[2] text-muted-foreground">
             يشمل التعاقد مؤلفين للدكتور ياسر سيد عبد السلام قطب في القانون والذكاء الاصطناعي والمقاصد وجودة القرار.
             ورد في بيانات الطرف الأول بالعقد اسم الهيئة العامة لشؤون المطابع الأميرية وبحر الأنظمة القانونية،
-            مع النشر من خلال المنصة الفقهية الرقمية. لم تُؤكّد إتاحة النسختين التجاريتين بعد.
+            مع النشر من خلال المنصة الفقهية الرقمية. صدر كتاب القانون والتنمية الرشيدة والذكاء الاصطناعي إلكترونيًا وأصبح متاحًا للاقتناء.
           </p>
           <div className="mt-6 grid gap-5 md:grid-cols-2">
             <article className="flex flex-col items-center gap-4 rounded-xl border border-border bg-background/40 p-4 text-center sm:flex-row sm:text-right">
@@ -58,7 +58,8 @@ export default function Works() {
               <div className="flex-1">
                 <h4 className="font-display text-lg font-bold leading-relaxed">القانون والتنمية الرشيدة والذكاء الاصطناعي في عصر التحول الرقمي</h4>
                 <p className="my-2 text-sm leading-[1.9] text-muted-foreground">قراءة في الحوكمة والتنمية والتحول الرقمي وجودة القرار القانوني والتنموي.</p>
-                <a href="/books/law-development-ai-digital-2026/" className="text-sm font-bold text-primary underline underline-offset-4">قراءة النبذة العلمية ومحاور الكتاب</a>
+                <p className="mb-2 text-sm font-bold text-primary">صدر إلكترونيًا عبر المنصة الفقهية الرقمية</p>
+                <a href="/books/law-development-ai-digital-2026/" className="text-sm font-bold text-primary underline underline-offset-4">صفحة الإصدار ورابط الاقتناء</a>
               </div>
             </article>
             <article className="flex flex-col items-center gap-4 rounded-xl border border-border bg-background/40 p-4 text-center sm:flex-row sm:text-right">
