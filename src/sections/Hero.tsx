@@ -105,6 +105,14 @@ export default function Hero() {
             اكتشف المسيرة المهنية
           </a>
           <a
+            href="/en/articles/"
+            lang="en"
+            dir="ltr"
+            className="rounded-lg border border-primary/50 bg-primary/5 px-7 py-3 text-sm font-bold text-primary transition-all hover:bg-primary/15"
+          >
+            English Articles
+          </a>
+          <a
             href="#contact"
             className="rounded-lg border border-primary/50 bg-primary/5 px-7 py-3 text-sm font-bold text-primary transition-all hover:bg-primary/15"
           >

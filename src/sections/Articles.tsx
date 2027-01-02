@@ -17,6 +17,9 @@ export default function Articles() {
           description="عناوين من الأعمال الفكرية والتحليلية؛ تُتاح القراءة والتحميل للأعمال التي استوفت المراجعة والإخراج المعتمد."
         />
 
+        <div className="mb-6 flex justify-center">
+          <a href="/en/articles/" lang="en" dir="ltr" className="inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-primary/40 bg-primary/10 px-5 py-3 text-sm font-bold text-primary transition-colors hover:bg-primary hover:text-primary-foreground">English Articles</a>
+        </div>
         <div className="grid gap-5 md:grid-cols-2">
           {articles.map((a, i) => {
             const isEnglish = a.language === 'en';
